@@ -1,0 +1,20 @@
+{
+    "experiment": "resnet18_feature_extraction_with_augmentation",
+    "model": "resnet18",
+    "augmentation": true,
+    "fine_tune": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "num_epochs": 30,
+    "weight_decay": 0.0001,
+    "test_loss": 0.3591095887952381,
+    "test_accuracy": 0.8715277777777778,
+    "test_macro_f1": 0.8707274222187962,
+    "class_names": [
+        "daisy",
+        "dandelion",
+        "rose",
+        "sunflower",
+        "tulip"
+    ]
+}

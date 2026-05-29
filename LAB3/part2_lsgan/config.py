@@ -1,0 +1,33 @@
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+DATA_DIR = BASE_DIR / "data"
+CHECKPOINT_DIR = BASE_DIR / "checkpoints"
+OUTPUT_DIR = BASE_DIR / "outputs"
+
+SAMPLES_DIR = OUTPUT_DIR / "samples"
+PLOTS_DIR = OUTPUT_DIR / "plots"
+GRIDS_DIR = OUTPUT_DIR / "grids"
+FID_DIR = OUTPUT_DIR / "fid"
+
+DATASETS = ["kmnist"]
+
+IMAGE_SIZE = 32
+IMAGE_CHANNELS = 1
+LATENT_DIM = 64
+
+BATCH_SIZE = 8
+NUM_EPOCHS = 20
+LEARNING_RATE = 0.0002
+BETA1 = 0.5
+BETA2 = 0.999
+
+SAMPLE_INTERVAL = 1
+CHECKPOINT_INTERVAL = 2
+
+NUM_WORKERS = 0
+SEED = 42
+DEVICE = "cuda"
+
+NUM_FID_IMAGES = 1000

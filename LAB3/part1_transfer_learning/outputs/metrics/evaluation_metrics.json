@@ -1,0 +1,13 @@
+{
+    "model": "resnet18",
+    "test_loss": 0.22015468224331183,
+    "test_accuracy": 0.9282407407407407,
+    "test_macro_f1": 0.9274592480470094,
+    "class_names": [
+        "daisy",
+        "dandelion",
+        "rose",
+        "sunflower",
+        "tulip"
+    ]
+}

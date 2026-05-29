@@ -1,0 +1,20 @@
+{
+    "experiment": "efficientnet_b0_without_augmentation",
+    "model": "efficientnet_b0",
+    "augmentation": false,
+    "fine_tune": true,
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "num_epochs": 30,
+    "weight_decay": 0.0001,
+    "test_loss": 0.21675050867445492,
+    "test_accuracy": 0.9351851851851852,
+    "test_macro_f1": 0.9356165716024734,
+    "class_names": [
+        "daisy",
+        "dandelion",
+        "rose",
+        "sunflower",
+        "tulip"
+    ]
+}

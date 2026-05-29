@@ -1,0 +1,20 @@
+{
+    "experiment": "resnet18_with_augmentation",
+    "model": "resnet18",
+    "augmentation": true,
+    "fine_tune": true,
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "num_epochs": 30,
+    "weight_decay": 0.0001,
+    "test_loss": 0.3148272395547893,
+    "test_accuracy": 0.9247685185185185,
+    "test_macro_f1": 0.9237121024017643,
+    "class_names": [
+        "daisy",
+        "dandelion",
+        "rose",
+        "sunflower",
+        "tulip"
+    ]
+}

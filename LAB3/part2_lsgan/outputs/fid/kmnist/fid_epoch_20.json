@@ -1,0 +1,6 @@
+{
+    "dataset": "kmnist",
+    "epoch": 20,
+    "num_images": 1000,
+    "fid": 26.798227689103804
+}

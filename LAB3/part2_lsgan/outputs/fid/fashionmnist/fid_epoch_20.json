@@ -1,0 +1,6 @@
+{
+    "dataset": "fashionmnist",
+    "epoch": 20,
+    "num_images": 1000,
+    "fid": 38.869244671796494
+}

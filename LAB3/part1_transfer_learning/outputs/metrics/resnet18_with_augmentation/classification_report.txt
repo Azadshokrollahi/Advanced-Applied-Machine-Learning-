@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+       daisy     0.9038    0.9216    0.9126       153
+   dandelion     0.9614    0.9431    0.9522       211
+        rose     0.9103    0.9045    0.9073       157
+   sunflower     0.9097    0.9658    0.9369       146
+       tulip     0.9263    0.8934    0.9096       197
+
+    accuracy                         0.9248       864
+   macro avg     0.9223    0.9257    0.9237       864
+weighted avg     0.9252    0.9248    0.9247       864
